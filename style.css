@@ -1,0 +1,106 @@
+body{
+margin:0;
+display:flex;
+background: #f4f6f9;
+}
+
+#sidebar{
+width: 290px;
+background: #163a6b;
+color: #fff;
+height: 100vh;
+padding: 20px;
+position: fixed;
+}
+.logo img{
+width: 270px;
+margin-bottom: 50px
+}
+
+#sidebar a{
+display: block;
+font-size: 21px;
+color: #fff;
+text-decoration: none;
+margin: 40px 45px 20px;
+}
+#sidebar a.menu-item{
+gap: 10px;
+color: #fff;
+text-decoration: none;
+font-size: 19px;
+margin: 12px 0;
+padding: 8px 15px;
+}
+
+#sidebar a#red{
+color: red;
+}
+
+#sidebar a.menu-item img {
+color: white;
+width: 26px;
+height: 24px;
+}
+
+.content{
+margin-left:290px;
+padding: 20px;
+width: 100%;
+}
+
+.carte{
+background: #163a6b;
+color: white;
+width: 240px;
+padding: 25px;
+margin-right: 20px;
+margin-left: 25px;
+}
+.carte h3{
+margin: 0;
+font-size: 23px;
+}
+.carte p{
+margin: 14px 0 0;
+font-size: 38px;
+margin-bottom: 10px;
+color: #31E327;
+font-weight: 500;
+}
+
+.carte .mark{
+background: #163a6b;
+}
+.mark img {
+margin-top: 15px;
+width: 46px;
+height: 46px;
+}
+.box{
+background: #163a6b;
+border-radius: 12px;
+padding: 15px;
+margin: 20px 20px;
+}
+
+table{
+border: 1px solid #000;
+width: 100%;
+border-collapse: separate;
+border-spacing: 0;
+border-radius: 12px;
+overflow: hidden;
+margin-top: 10px;
+}
+
+th, td{
+padding: 10px;
+text-align: left;
+}
+th{
+background: #1f4f8a;
+color: white;
+}
+
+

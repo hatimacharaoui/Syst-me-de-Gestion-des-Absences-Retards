@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link href="Presence/style.css" rel="stylesheet">
+    <link href="bootstrap.min.css" rel="stylesheet">
+    <title>ENAA</title>
+</head>
+<body>
+<div class="sidebar"></div>
+
+
+<!-- Dashboard -->
+<div id="dashboard" class="dashboard d-none">
+
+    <!-- Page Présence -->
+    <div class="main-content" style="margin-left:250px;">
+        <div class="top-bar d-flex justify-content-end align-items-center bg-white shadow p-3 px-4"></div>
+
+        <div class="content-area p-5" style="background-color:#f5f7fa; min-height:calc(100vh - 80px);">
+            <!-- pagePresence ici -->
+            <div id="pagePresence" class="page-content" style="display: none;">
+                <h1 class="page-title fs-1 fw-bold mb-4" style="color:#1e3a5f;">Prise de Presence Quotidienne</h1>
+
+                <div class="info-card bg-white rounded-3 p-4 shadow-sm mb-4">
+                    <button  id="savePresence"   class="btn btn-primary mb-3"><i class="fas fa-save"></i> Enregistrer la presence</button>
+
+                    <h6 class="text-muted mb-3">SELECTIONNER LA DATE</h6>
+                    <input id="date" type="date" class="form-control w-50 mb-4">
+                    <div class="student-detail d-flex align-items-center mb-2 p-3 rounded mt-3">
+                        <!--<div class="student-avatar d-flex align-items-center justify-content-center text-white fw-bold rounded" style="width:35px; height:35px; font-size:0.85rem; border-radius:8px; background-color:#f59e0b;" ></div>-->
+                        <div  id="listesetudiants" class="flex-grow-1">
+
+                            <!-- </div>
+                             <button id="btn_present"  class="btn btn-action btn fw-semibold px-3 py-2 rounded btn-success">Present</button>
+                             <button id="btn_absent" class="btn btn-action btn fw-semibold px-3 py-2 rounded btn-danger ">Absent</button>
+                             <button  id="btn_retard" class="btn btn-action btn fw-semibold px-3 py-2 rounded btn-warning ">Retard</button>
+                         </div>-->
+                        </div>
+                    </div>
+
+
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+            <script src="bootstrap.bundle.min.js"></script>
+<script src="Presence/script.js"></script>
+</body>
+</html>
